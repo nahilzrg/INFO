@@ -13,5 +13,6 @@ def minimum(gameState: dict, stat: str) -> bool:
 def afficher_stat(gameState: dict) -> None:
     for cle in gameState:
         print(f" {cle.upper():<10} : {gameState[cle]}")
+    print("\n")
     
     

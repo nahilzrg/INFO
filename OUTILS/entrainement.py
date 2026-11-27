@@ -64,9 +64,9 @@ def entrainement_dribble(gameState: dict) -> None:
                 gameState["dribble"] -= 1
             else:
                 print("Excellent, l'adversaire est tombé \n ")
-                gameState["dribble"] += 4
+                gameState["dribble"] += 3
                 if choix_dribble == 1 or choix_dribble == 2:
-                    gameState["popularite"] += 3
+                    gameState["popularite"] += 2
         choix_dribble = 0
                 
     return
