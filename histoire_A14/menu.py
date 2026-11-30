@@ -3,7 +3,7 @@ def menu() -> dict:
     """Création du personnage : retourne le dictionnaire gameState."""
     print("=== CREATION DU PERSONNAGE ===")
     nom: str = input("Quel est votre nom ? ")
-    print(f"Bonjour {nom}, vous venez d'être seléctionné en équipe de France par Zidane en tant que dernière attaquant.\nMais avant de commencer, vous allez participer à votre toute première conference de presse.\n")
+    print(f"\nBonjour {nom}, vous venez d'être seléctionné en équipe de France par Zidane en tant que dernière attaquant.\nMais avant de commencer, vous allez participer à votre toute première conference de presse.\n")
     
     gameState: dict = {
         "nom": nom,
