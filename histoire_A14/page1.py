@@ -1,3 +1,4 @@
+from ASCII.ascii_conference_de_presse import ascii_conference_de_presse
 
 def page1(gameState: dict) -> int:
     res = -2
@@ -5,6 +6,7 @@ def page1(gameState: dict) -> int:
     print("=== CONFERENCE DE PRESSE ===")
     print(f"Journaliste : Bienvenue {gameState["nom"]} et félicitation pour votre toute première seléction en équipe de France.\nPassons aux questions\n")
     
+    ascii_conference_de_presse()
     
     style_de_jeu: int = int(input("Quelle style vous représente le plus ? \n 1. buteur      2. passeur décisif      3. dribbleur        4. Un peu des trois "))
     if style_de_jeu == 1:
