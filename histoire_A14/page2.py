@@ -6,7 +6,7 @@ def page2(gameState: dict) -> int:
     
     print("Personne en france n'a confiance en vous. Comment réagissez vous à ces critiques ? \n")
      
-    choix = int(input(" 1. Partir énervé sans un mot     2. ' Je répondrais par mon jeu ' \n"))
+    choix = int(input(" 1. Partir énervé sans un mot     2. ' Je répondrais par mon jeu '  > "))
     if choix == 1:
         gameState["popularite"] = 0
         res = 4

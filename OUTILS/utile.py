@@ -15,4 +15,21 @@ def afficher_stat(gameState: dict) -> None:
         print(f" {cle.upper():<10} : {gameState[cle]}")
     print("\n")
     
+
+def titu(gameState: dict) -> int:
+    res = 90
+    if gameState["confiance"] >= 70:
+        res = 0
+        
+    elif gameState["confiance"] >= 50:
+        res = 45
+        
+    elif gameState["confiance"] >= 30:
+        res = 60
+        
+    elif gameState["confiance"] >= 10:
+        res = 85
+        
+    return res
+    
     
