@@ -9,7 +9,7 @@ def page7(gameState: dict) -> int:
     print("'Je compte sur vous tous pour donner le maximun. Je sais que certain ici ne sont pas annoncé favori pour être titulaire mais il faut y croire.'\n")
     
     print("Que voulez vous faire ? : ")
-    choix: int = int(input("1. S'entrainer pour peut être être titulaire     2. S'intégrer au groupe     3. Attendre le jour de match"))
+    choix: int = int(input("1. S'entrainer pour peut être être titulaire     2. S'intégrer au groupe     3. Attendre le jour de match > "))
     if choix == 1:
         print("\nPassons alors a un entrainement puis tu seras directement au jour de match.")
         print("=== ENTRAINEMENT ===")
