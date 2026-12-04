@@ -1,3 +1,4 @@
+import random
 
 def maximum(gameState: dict, stat: str) -> None:
     if gameState[stat] >= 99:
@@ -31,5 +32,4 @@ def titu(gameState: dict) -> int:
         res = 85
         
     return res
-    
     

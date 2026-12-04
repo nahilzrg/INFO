@@ -16,7 +16,7 @@ def page8(gameState:  dict) -> int:
     elif choix == 2:
         print("Tu profite de cette sortie avec toute l'équipe. Et passe un bon moment.")
         gameState["popularite"] += 2
-        gameState["confiance"] += 2
+        gameState["confiance"] += 45
         res = 9
     
     return res

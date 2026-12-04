@@ -1,4 +1,5 @@
 from OUTILS.match_1 import match_1
+import random
 
 def page10(gameState:  dict) -> int:
     res =-2
@@ -6,7 +7,7 @@ def page10(gameState:  dict) -> int:
     france = 3
     senegal = 1
     
-    print("Dés ton entrer en jeu, l'équipe de France réalise un exelente contre-attaque.")
+    print("Dés ton entrer en jeu, l'équipe de France réalise un excellente contre-attaque.")
     print("C'est toi qui a le ballon")
     choix=int(input(" 1. Tu la gardes et montes au cage tout seul     2. Tu fais une passe en profondeur à MBAPPE       3. Tu la gardes et fais parler ta vitesse"))
     if choix==1:
@@ -59,16 +60,12 @@ def page10(gameState:  dict) -> int:
             gameState["confiance"] -= 1
         
     elif choix==3:
-        chance_de_réussite=gameState["vitesse"]-50:
-                    
-                    
+        if chance_de_réussite==gameState["vitesse"]-50:
+                res = 6
         else:
             print("Tu as été trop égoiste. Ton équipe perd le ballon. Le coach est furieux")
             gameState["confiance"] -= 1
             gameState["popularite"] -= 1
-            
-    elif choix==3:
-        
     
     else:
         print("Ton choix est invalide. Tu as gaché ton action pour comportement anti-sportif.")
