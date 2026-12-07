@@ -25,5 +25,6 @@ def menu() -> dict:
                            ["Norvège", 0, 0, 0], 
                            ["Irak", 0, 0, 0]]
                            }
+
     
     return gameState
